@@ -1,2 +1,3 @@
 Hello world
 Status of the scope
+Adding content to the new branch after this step
